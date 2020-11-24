@@ -16,4 +16,5 @@ _Dynamic clamp software used for modelling of artificial synaptic response._ We 
 The software triad should interact in sequence according to the designed protocol (Figure 1).
 
 [url=https://ibb.co/tMhS2QS][img]https://i.ibb.co/bg3xvQx/protocol.png[/img][/url]
+
 [url=https://imgbb.com/]private com hd[/url]
