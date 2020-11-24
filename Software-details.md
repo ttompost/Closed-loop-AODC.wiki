@@ -13,8 +13,4 @@ _Toolbox for processing recordings obtained with calcium or voltage imaging._ On
 
 _Dynamic clamp software used for modelling of artificial synaptic response._ We use StdpC in all-optical setup to modulate optogenetic signal used for photostimulation. The StdpC should take streaming data points computed by OnACID (see CaImAn above) as its input, model the synaptic conductance and use the simulated synaptic response to affect light intensity used for optogenetic photostimulation.
 
-The software triad should interact in sequence according to the designed protocol (Figure 1).
-
-[url=https://ibb.co/tMhS2QS][img]https://i.ibb.co/bg3xvQx/protocol.png[/img][/url]
-
-[url=https://imgbb.com/]private com hd[/url]
+The software triad should interact in sequence according to the designed protocol (![Figure 1](https://ibb.co/tMhS2QS)).
